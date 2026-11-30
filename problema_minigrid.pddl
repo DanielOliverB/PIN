@@ -9,21 +9,21 @@
   (:domain minigrid-lava)
 
   (:objects
-    ;; Agentes
+    ; Agentes
     a1 a2 - agent
 
-    ;; Celdas de la cuadrícula 7x7
+    ; Celdas de la cuadrícula 7x7
     c_0_0 c_0_1 c_0_2 c_0_3 c_0_4 c_0_5 c_0_6 c_1_0 c_1_1 c_1_2 c_1_3 c_1_4 c_1_5 c_1_6 c_2_0 c_2_1 c_2_2 c_2_3 c_2_4 c_2_5 c_2_6 c_3_0 c_3_1 c_3_2 c_3_3 c_3_4 c_3_5 c_3_6 c_4_0 c_4_1 c_4_2 c_4_3 c_4_4 c_4_5 c_4_6 c_5_0 c_5_1 c_5_2 c_5_3 c_5_4 c_5_5 c_5_6 c_6_0 c_6_1 c_6_2 c_6_3 c_6_4 c_6_5 c_6_6 - cell
 
-    ;; Direcciones ortogonales
+    ; Direcciones ortogonales
     north south east west - direction
 
-    ;; Colores de puertas y llaves
+    ; Colores de puertas y llaves
     red blue - color
   )
 
   (:init
-    ;; Topología del grid (adyacencias dirigidas en el grid 7x7)
+    ; Adyacencias 7x7
     (next-cell c_0_0 c_1_0 south)
     (next-cell c_0_0 c_0_1 east)
     (next-cell c_0_1 c_1_1 south)
@@ -193,7 +193,7 @@
     (next-cell c_6_6 c_5_6 north)
     (next-cell c_6_6 c_6_5 west)
 
-    ;; Matriz de giros válidos de 90 grados
+    ; Giros validos
     (can-turn north east)
     (can-turn north west)
     (can-turn south east)
@@ -203,9 +203,8 @@
     (can-turn west north)
     (can-turn west south)
 
-    ;; Celdas transitables inicialmente (passable)
-    ;; Según la especificación, son transitables todas las casillas excepto:
-    ;; paredes, lava, llaves en el suelo y puertas cerradas/bloqueadas.
+    ; Celdas transitables inicialmente
+    ; Todas excepto: paredes, lava, llaves en el suelo y puertas cerradas/bloqueadas.
     (passable c_0_0)
     (passable c_0_1)
     (passable c_0_2)
@@ -244,8 +243,8 @@
     (passable c_6_5)
     (passable c_6_6)
 
-    ;; Celdas libres de agentes (clear)
-    ;; Todas las celdas están libres excepto las ocupadas inicialmente por a1 (c_0_0) y a2 (c_4_0).
+    ; Celdas sin agentes
+    ; Todas están libres excepto las ocupadas inicialmente por a1 (c_0_0) y a2 (c_4_0).
     (clear c_0_1)
     (clear c_0_2)
     (clear c_0_3)
@@ -294,24 +293,24 @@
     (clear c_6_5)
     (clear c_6_6)
 
-    ;; Llaves depositadas en el suelo
+    ; Llaves en el suelo
     (key-at c_0_3 blue)
     (key-at c_5_0 red)
 
-    ;; Puertas y su estado inicial (cerradas con llave: door-locked)
+    ; Puertas
     (door-at c_2_4 blue)
     (door-locked c_2_4)
 
     (door-at c_4_2 red)
     (door-locked c_4_2)
 
-    ;; Estado inicial de los agentes
-    ;; Agente a1 situado en (0,0) encarando al este con la mano vacía
+    ; Agentesç
+    ; A1
     (at-agent a1 c_0_0)
     (facing a1 east)
     (agent-hand-empty a1)
 
-    ;; Agente a2 situado en (4,0) encarando al sur con la mano vacía
+    ; A1
     (at-agent a2 c_4_0)
     (facing a2 south)
     (agent-hand-empty a2)
@@ -319,10 +318,10 @@
 
   (:goal
     (and
-      ;; El objetivo del agente a1 (G1) es alcanzar la casilla (4,3)
+      ; A1
       (at-agent a1 c_4_3)
 
-      ;; El objetivo del agente a2 (G2) es alcanzar la casilla (2,5)
+      ; A2
       (at-agent a2 c_2_5)
     )
   )
