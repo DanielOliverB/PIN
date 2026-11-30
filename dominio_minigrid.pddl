@@ -2,39 +2,39 @@
 ;;; DOMINIO: MiniGrid-Lava
 ;;; Asignatura: Planificación Automática (MIARFID - UPV)
 ;;; Práctica 1 - Apartado a)
-;;; Formulación: STRIPS puro afirmativo con :typing
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
+; Definimos el dominio completo dentro de este paréntesis
 (define (domain minigrid-lava)
   (:requirements :strips :typing)
 
+  ; Definimos las clases
   (:types
+    ; El guión indica que agent, cell, etc. son subtipos de object. Aunque no haría falta declararlo.
     agent cell direction color - object
   )
 
   (:predicates
-    ;; Ubicación y orientación de los agentes
     (at-agent ?a - agent ?c - cell)
     (facing ?a - agent ?d - direction)
 
-    ;; Mano del agente (máximo 1 llave sostenida a la vez)
+    ; Mano del agente (máximo 1 llave sostenida a la vez)
     (agent-holding ?a - agent ?col - color)
+    ; Aqui no hay variable llave porque no tiene ninguna en mano
     (agent-hand-empty ?a - agent)
 
-    ;; Estado de ocupación y transitabilidad de las celdas
-    (clear ?c - cell)      ;; La celda no tiene ningún agente dentro (está libre)
-    (passable ?c - cell)   ;; La celda es físicamente transitable (no pared, no lava, no llave en el suelo)
-
-    ;; Topología estática del grid (conectividad dirigida)
+    ; Libre de agentes
+    (clear ?c - cell)
+    ; La celda es físicamente transitable (no pared, no lava, no llave en el suelo)
+    (passable ?c - cell)
+    ; La relación tiene que ser definida bidireccionalmente en el problema
     (next-cell ?from - cell ?to - cell ?dir - direction)
 
-    ;; Matriz de giros válidos de 90 grados
+    ;; ¿Se puede girar con un solo giro de 90 grados?
     (can-turn ?d1 - direction ?d2 - direction)
 
-    ;; Gestión afirmativa de llaves en el suelo
     (key-at ?c - cell ?col - color)
 
-    ;; Gestión afirmativa de puertas
     (door-at ?c - cell ?col - color)
     (door-open ?c - cell)
     (door-closed ?c - cell)
@@ -42,7 +42,7 @@
   )
 
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-  ;; 1. Giro del Agente (Cambio de Orientación en 90 grados)
+  ;; Giro del Agente
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
   (:action turn
     :parameters (?a - agent ?d_from - direction ?d_to - direction)
@@ -57,8 +57,7 @@
   )
 
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-  ;; 2. Movimiento del Agente (Avance en la dirección encarada)
-  ;; Requiere que la celda destino sea transitable (passable) y libre de agentes (clear).
+  ;; Movimiento
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
   (:action move
     :parameters (?a - agent ?from - cell ?to - cell ?dir - direction)
@@ -78,9 +77,7 @@
   )
 
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-  ;; 3. Recoger Llave (Pick-up)
-  ;; El agente está en una casilla adyacente encarando la llave y con mano vacía.
-  ;; Al recoger la llave, dicha celda pasa a ser transitable (passable).
+  ;; 3. Recoger Llave
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
   (:action pick-key
     :parameters (?a - agent ?from - cell ?key-cell - cell ?dir - direction ?col - color)
@@ -100,9 +97,7 @@
   )
 
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-  ;; 4. Soltar Llave (Drop)
-  ;; El agente deposita la llave en una casilla transitable frente a él.
-  ;; La casilla vuelve a quedar obstruida por la llave (deja de ser passable).
+  ;; 4. Soltar Llave
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
   (:action drop-key
     :parameters (?a - agent ?from - cell ?target-cell - cell ?dir - direction ?col - color)
@@ -122,9 +117,7 @@
   )
 
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-  ;; 5. Desbloquear y Abrir Puerta con Llave (Unlock & Open)
-  ;; El agente encara la puerta bloqueada (door-locked) y tiene la llave del mismo color.
-  ;; La puerta pasa a estar abierta (door-open) y la celda se vuelve transitable (passable).
+  ;; 5. Desbloquear y Abrir Puerta con Llave
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
   (:action unlock-door
     :parameters (?a - agent ?from - cell ?door-cell - cell ?dir - direction ?col - color)
@@ -132,6 +125,7 @@
       (at-agent ?a ?from)
       (facing ?a ?dir)
       (next-cell ?from ?door-cell ?dir)
+      ; Aqui se comprueba tambien su color
       (door-at ?door-cell ?col)
       (door-locked ?door-cell)
       (agent-holding ?a ?col)
@@ -145,7 +139,6 @@
 
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
   ;; 6. Abrir Puerta sin Cerrojo (Open Door)
-  ;; Pasa de estar cerrada (door-closed) a abierta (door-open) y transitable (passable).
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
   (:action open-door
     :parameters (?a - agent ?from - cell ?door-cell - cell ?dir - direction ?col - color)
@@ -164,8 +157,7 @@
   )
 
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-  ;; 7. Cerrar Puerta sin Llave (Close Door)
-  ;; Pasa de open a closed (deja de ser passable). Requiere que la celda esté libre de agentes (clear).
+  ;; 7. Cerrar Puerta sin Llave
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
   (:action close-door
     :parameters (?a - agent ?from - cell ?door-cell - cell ?dir - direction ?col - color)
@@ -185,8 +177,7 @@
   )
 
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
-  ;; 8. Cerrar Puerta con Llave (Lock Door)
-  ;; Pasa de closed a locked. Requiere tener la llave y que la celda esté libre de agentes (clear).
+  ;; 8. Cerrar Puerta con Llave
   ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
   (:action lock-door
     :parameters (?a - agent ?from - cell ?door-cell - cell ?dir - direction ?col - color)
