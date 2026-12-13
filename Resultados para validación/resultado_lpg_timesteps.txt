@@ -1,0 +1,104 @@
+
+
+NUMERIC_THREATS_MODE: 0
+
+; Command line: ./lpg -o dominio_minigrid.pddl -f problema_minigrid.pddl -n 1 -out plan_lpg_timesteps -timesteps   
+
+
+Parsing domain file:  domain 'MINIGRID-LAVA' defined ... done.
+Parsing problem file:  problem 'MINIGRID-LAVA-P1' defined ... done.
+
+
+
+Modality: Incremental Planner
+
+Number of actions             :    1144
+Number of conditional actions :       0
+Number of facts               :     266
+
+
+Analyzing Planning Problem:
+	Temporal Planning Problem: NO
+	Numeric Planning Problem: NO
+	Problem with Timed Initial Literals: NO
+	Problem with Derived Predicates: NO
+
+Evaluation function weights:
+     Action duration 1.00; Action cost 0.00
+
+
+Computing mutex... done
+
+Preprocessing total time: 0.02 seconds
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using null plan
+............ solution found: 
+ first_solution_cpu_time: 0.24 
+
+Plan computed:
+   Time: (ACTION) [action Duration; action Cost]
+ 0.0000: (PICK-KEY A2 C_4_0 C_5_0 SOUTH RED) [D:1.00; C:1.00]
+ 0.0000: (TURN A1 EAST SOUTH) [D:1.00; C:1.00]
+ 1.0000: (TURN A2 SOUTH EAST) [D:1.00; C:1.00]
+ 1.0000: (TURN A1 SOUTH WEST) [D:1.00; C:1.00]
+ 2.0000: (MOVE A2 C_4_0 C_4_1 EAST) [D:1.00; C:1.00]
+ 2.0000: (TURN A1 WEST SOUTH) [D:1.00; C:1.00]
+ 3.0000: (UNLOCK-DOOR A2 C_4_1 C_4_2 EAST RED) [D:1.00; C:1.00]
+ 3.0000: (MOVE A1 C_0_0 C_1_0 SOUTH) [D:1.00; C:1.00]
+ 4.0000: (CLOSE-DOOR A2 C_4_1 C_4_2 EAST RED) [D:1.00; C:1.00]
+ 4.0000: (MOVE A1 C_1_0 C_2_0 SOUTH) [D:1.00; C:1.00]
+ 5.0000: (OPEN-DOOR A2 C_4_1 C_4_2 EAST RED) [D:1.00; C:1.00]
+ 5.0000: (MOVE A1 C_2_0 C_3_0 SOUTH) [D:1.00; C:1.00]
+ 6.0000: (TURN A1 SOUTH EAST) [D:1.00; C:1.00]
+ 6.0000: (TURN A2 EAST SOUTH) [D:1.00; C:1.00]
+ 7.0000: (MOVE A1 C_3_0 C_3_1 EAST) [D:1.00; C:1.00]
+ 7.0000: (TURN A2 SOUTH WEST) [D:1.00; C:1.00]
+ 8.0000: (TURN A1 EAST SOUTH) [D:1.00; C:1.00]
+ 8.0000: (MOVE A2 C_4_1 C_4_0 WEST) [D:1.00; C:1.00]
+ 9.0000: (MOVE A1 C_3_1 C_4_1 SOUTH) [D:1.00; C:1.00]
+ 9.0000: (TURN A2 WEST SOUTH) [D:1.00; C:1.00]
+ 10.0000: (TURN A1 SOUTH WEST) [D:1.00; C:1.00]
+ 10.0000: (TURN A2 SOUTH EAST) [D:1.00; C:1.00]
+ 11.0000: (TURN A1 WEST NORTH) [D:1.00; C:1.00]
+ 12.0000: (TURN A1 NORTH EAST) [D:1.00; C:1.00]
+ 13.0000: (MOVE A1 C_4_1 C_4_2 EAST) [D:1.00; C:1.00]
+ 14.0000: (MOVE A1 C_4_2 C_4_3 EAST) [D:1.00; C:1.00]
+ 14.0000: (MOVE A2 C_4_0 C_4_1 EAST) [D:1.00; C:1.00]
+ 15.0000: (MOVE A2 C_4_1 C_4_2 EAST) [D:1.00; C:1.00]
+ 16.0000: (TURN A2 EAST SOUTH) [D:1.00; C:1.00]
+ 17.0000: (MOVE A2 C_4_2 C_5_2 SOUTH) [D:1.00; C:1.00]
+ 18.0000: (TURN A2 SOUTH EAST) [D:1.00; C:1.00]
+ 19.0000: (MOVE A2 C_5_2 C_5_3 EAST) [D:1.00; C:1.00]
+ 20.0000: (TURN A2 EAST SOUTH) [D:1.00; C:1.00]
+ 21.0000: (MOVE A2 C_5_3 C_6_3 SOUTH) [D:1.00; C:1.00]
+ 22.0000: (TURN A2 SOUTH EAST) [D:1.00; C:1.00]
+ 23.0000: (MOVE A2 C_6_3 C_6_4 EAST) [D:1.00; C:1.00]
+ 24.0000: (MOVE A2 C_6_4 C_6_5 EAST) [D:1.00; C:1.00]
+ 25.0000: (MOVE A2 C_6_5 C_6_6 EAST) [D:1.00; C:1.00]
+ 26.0000: (TURN A2 EAST NORTH) [D:1.00; C:1.00]
+ 27.0000: (MOVE A2 C_6_6 C_5_6 NORTH) [D:1.00; C:1.00]
+ 28.0000: (TURN A2 NORTH EAST) [D:1.00; C:1.00]
+ 29.0000: (TURN A2 EAST NORTH) [D:1.00; C:1.00]
+ 30.0000: (MOVE A2 C_5_6 C_4_6 NORTH) [D:1.00; C:1.00]
+ 31.0000: (MOVE A2 C_4_6 C_3_6 NORTH) [D:1.00; C:1.00]
+ 32.0000: (MOVE A2 C_3_6 C_2_6 NORTH) [D:1.00; C:1.00]
+ 33.0000: (TURN A2 NORTH WEST) [D:1.00; C:1.00]
+ 34.0000: (MOVE A2 C_2_6 C_2_5 WEST) [D:1.00; C:1.00]
+ 35.0000: (TURN A2 WEST SOUTH) [D:1.00; C:1.00]
+ 36.0000: (MOVE A2 C_2_5 C_3_5 SOUTH) [D:1.00; C:1.00]
+ 37.0000: (TURN A2 SOUTH EAST) [D:1.00; C:1.00]
+ 38.0000: (TURN A2 EAST NORTH) [D:1.00; C:1.00]
+ 39.0000: (MOVE A2 C_3_5 C_2_5 NORTH) [D:1.00; C:1.00]
+
+
+Solution number: 1
+Total time:      0.24
+Search time:     0.22
+Actions:         52
+Duration:        40.000
+Plan quality:    52.000 
+Total Num Flips: 1844
+     Plan file:       plan_lpg_timesteps_1_1.SOL
+

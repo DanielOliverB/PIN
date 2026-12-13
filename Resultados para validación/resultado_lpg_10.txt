@@ -1,0 +1,571 @@
+
+
+NUMERIC_THREATS_MODE: 0
+
+; Command line: ./lpg -o dominio_minigrid.pddl -f problema_minigrid.pddl -n 10 -out plan_lpg_10   
+
+
+Parsing domain file:  domain 'MINIGRID-LAVA' defined ... done.
+Parsing problem file:  problem 'MINIGRID-LAVA-P1' defined ... done.
+
+
+
+Modality: Incremental Planner
+
+Number of actions             :    1144
+Number of conditional actions :       0
+Number of facts               :     266
+
+
+Analyzing Planning Problem:
+	Temporal Planning Problem: NO
+	Numeric Planning Problem: NO
+	Problem with Timed Initial Literals: NO
+	Problem with Derived Predicates: NO
+
+Evaluation function weights:
+     Action duration 0.00; Action cost 1.00
+
+
+Computing mutex... done
+
+Preprocessing total time: 0.02 seconds
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using null plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using null plan
+..................... search limit exceeded. Restart using null plan
+........................ search limit exceeded. Restart using null plan
+. solution found: 
+ first_solution_cpu_time: 0.57 
+Solution number: 1
+Total time:      0.57
+Search time:     0.55
+Actions:         57
+Duration:        29.000
+Plan quality:    57.000 
+Total Num Flips: 5278
+     Plan file:       plan_lpg_10_1_1.SOL Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+................... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............................ search limit exceeded. Restart using stored plan
+............................ found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+................ found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............................ search limit exceeded. Restart using stored plan
+................................. search limit exceeded. Restart using stored plan
+...................................... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+...................... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............................ search limit exceeded. Restart using stored plan
+................................. search limit exceeded. Restart using stored plan
+......................... found solution of bad quality.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............................ search limit exceeded. Restart using stored plan
+........ found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............................ search limit exceeded. Restart using stored plan
+................................. search limit exceeded. Restart using stored plan
+...................................... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+.................. found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using stored plan
+.................. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............................ search limit exceeded. Restart using stored plan
+............. solution found: 
+Solution number: 2
+Total time:      8.44
+Search time:     8.42
+Actions:         55
+Duration:        41.000
+Plan quality:    55.000 
+Total Num Flips: 88153
+     Plan file:       plan_lpg_10_2_1.SOL Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+... solution found: 
+Solution number: 3
+Total time:      9.04
+Search time:     9.02
+Actions:         42
+Duration:        28.000
+Plan quality:    42.000 
+Total Num Flips: 94096
+     Plan file:       plan_lpg_10_3_1.SOL Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+................. found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+.......... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+....................... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+.. solution found: 
+Solution number: 4
+Total time:      10.50
+Search time:     10.48
+Actions:         36
+Duration:        22.000
+Plan quality:    36.000 
+Total Num Flips: 109614
+     Plan file:       plan_lpg_10_4_1.SOL Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using stored plan
+.................. search limit exceeded. Restart using null plan
+.......... search limit exceeded. Restart using stored plan
+........... found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............................ search limit exceeded. Restart using stored plan
+............. found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+.... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.............. found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+.................... found solution of bad quality. Restart using stored plan
+........ found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............................ search limit exceeded. Restart using stored plan
+.......... found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+. solution found: 
+Solution number: 5
+Total time:      13.78
+Search time:     13.76
+Actions:         34
+Duration:        20.000
+Plan quality:    34.000 
+Total Num Flips: 143676
+     Plan file:       plan_lpg_10_5_1.SOL Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+................... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+. solution found: 
+Solution number: 6
+Total time:      14.99
+Search time:     14.97
+Actions:         26
+Duration:        18.000
+Plan quality:    26.000 
+Total Num Flips: 157424
+     Plan file:       plan_lpg_10_6_1.SOL Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+.... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+...... found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+....................... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+.... found solution of bad quality.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+.... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using stored plan
+.................. search limit exceeded. Restart using null plan
+.......... search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+.......... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using stored plan
+.................. search limit exceeded. Restart using null plan
+..................... search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............. found solution of bad quality. Restart using stored plan
+.......... found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using stored plan
+.................. search limit exceeded. Restart using null plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using stored plan
+.......................... found solution of bad quality.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+.... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+.... found solution of bad quality. Restart using stored plan
+.......... search limit exceeded. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+...... found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........ found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+.......... search limit exceeded. Restart using stored plan
+...... found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+.......................... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+........... found solution of bad quality.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+.. found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.......... search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+......................... found solution of bad quality. Restart using stored plan
+........ found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+.. found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using stored plan
+........ found solution of bad quality.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+........... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+.... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+.................... found solution of bad quality. Restart using stored plan
+........... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+.... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using stored plan
+.................. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+..... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+............ found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using null plan
+........... search limit exceeded. Restart using stored plan
+.......... search limit exceeded. Restart using stored plan
+........... search limit exceeded. Restart using null plan
+.......... found solution of bad quality. Restart using stored plan
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+............... search limit exceeded. Restart using null plan
+.................. search limit exceeded. Restart using stored plan
+..................... search limit exceeded. Restart using stored plan
+........................ search limit exceeded. Restart using null plan
+............................ search limit exceeded. Restart using stored plan
+................................. search limit exceeded. Restart using stored plan
+.......... search limit exceeded.
+
+Searching ('.' = every 50 search steps):
+........... search limit exceeded. Restart using stored plan
+............. search limit exceeded. Restart using stored plan
+... found solution of bad quality. Restart using null plan
+........... search limit exceeded. Restart using stored plan

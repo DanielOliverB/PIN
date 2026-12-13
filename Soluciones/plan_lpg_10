@@ -1,0 +1,38 @@
+
+; Version LPG-td-1.0
+; Seed 55053610
+; Command line: ./lpg -o dominio_minigrid.pddl -f problema_minigrid.pddl -n 10 -out plan_lpg_10 
+; Problem problema_minigrid.pddl
+; Actions having STRIPS duration
+; Time 14.99
+; Search time 14.97
+; Parsing time 0.01
+; Mutex time 0.01
+; NrActions 26
+
+0:   (PICK-KEY A2 C_4_0 C_5_0 SOUTH RED) [1]
+0:   (MOVE A1 C_0_0 C_0_1 EAST) [1]
+1:   (TURN A2 SOUTH EAST) [1]
+1:   (MOVE A1 C_0_1 C_0_2 EAST) [1]
+2:   (MOVE A2 C_4_0 C_4_1 EAST) [1]
+2:   (PICK-KEY A1 C_0_2 C_0_3 EAST BLUE) [1]
+3:   (UNLOCK-DOOR A2 C_4_1 C_4_2 EAST RED) [1]
+3:   (MOVE A1 C_0_2 C_0_3 EAST) [1]
+4:   (MOVE A2 C_4_1 C_4_2 EAST) [1]
+4:   (MOVE A1 C_0_3 C_0_4 EAST) [1]
+5:   (MOVE A2 C_4_2 C_4_3 EAST) [1]
+5:   (TURN A1 EAST SOUTH) [1]
+6:   (TURN A2 EAST NORTH) [1]
+6:   (MOVE A1 C_0_4 C_1_4 SOUTH) [1]
+7:   (MOVE A2 C_4_3 C_3_3 NORTH) [1]
+7:   (UNLOCK-DOOR A1 C_1_4 C_2_4 SOUTH BLUE) [1]
+8:   (MOVE A2 C_3_3 C_2_3 NORTH) [1]
+9:   (TURN A2 NORTH EAST) [1]
+10:   (MOVE A2 C_2_3 C_2_4 EAST) [1]
+11:   (MOVE A2 C_2_4 C_2_5 EAST) [1]
+12:   (MOVE A1 C_1_4 C_2_4 SOUTH) [1]
+13:   (TURN A1 SOUTH WEST) [1]
+14:   (MOVE A1 C_2_4 C_2_3 WEST) [1]
+15:   (TURN A1 WEST SOUTH) [1]
+16:   (MOVE A1 C_2_3 C_3_3 SOUTH) [1]
+17:   (MOVE A1 C_3_3 C_4_3 SOUTH) [1]

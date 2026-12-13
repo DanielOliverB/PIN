@@ -1,0 +1,80 @@
+
+ff: parsing domain file
+domain 'MINIGRID-LAVA' defined
+ ... done.
+ff: parsing problem file
+problem 'MINIGRID-LAVA-P1' defined
+ ... done.
+
+
+no metric specified. plan length assumed.
+
+checking for cyclic := effects --- OK.
+
+ff: search configuration is EHC, if that fails then  best-first on 1*g(s) + 5*h(s) where
+    metric is  plan length
+
+Cueing down from goal distance:   25 into depth [1]
+                                  24            [1]
+                                  23            [1]
+                                  22            [1][2]
+                                  21            [1]
+                                  19            [1]
+                                  18            [1][2]
+                                  17            [1]
+                                  16            [1]
+                                  15            [1][2][3]
+                                  14            [1]
+                                  13            [1]
+                                  12            [1]
+                                  11            [1][2]
+                                   8            [1]
+                                   7            [1]
+                                   6            [1]
+                                   5            [1]
+                                   4            [1][2]
+                                   3            [1]
+                                   2            [1]
+                                   1            [1]
+                                   0            
+
+ff: found legal plan as follows
+
+step    0: MOVE A1 C_0_0 C_0_1 EAST
+        1: PICK-KEY A2 C_4_0 C_5_0 SOUTH RED
+        2: TURN A2 SOUTH EAST
+        3: MOVE A2 C_4_0 C_4_1 EAST
+        4: UNLOCK-DOOR A2 C_4_1 C_4_2 EAST RED
+        5: MOVE A2 C_4_1 C_4_2 EAST
+        6: MOVE A2 C_4_2 C_4_3 EAST
+        7: TURN A2 EAST NORTH
+        8: MOVE A2 C_4_3 C_3_3 NORTH
+        9: MOVE A2 C_3_3 C_2_3 NORTH
+       10: TURN A2 NORTH EAST
+       11: MOVE A1 C_0_1 C_0_2 EAST
+       12: PICK-KEY A1 C_0_2 C_0_3 EAST BLUE
+       13: MOVE A1 C_0_2 C_0_3 EAST
+       14: MOVE A1 C_0_3 C_0_4 EAST
+       15: TURN A1 EAST NORTH
+       16: TURN A1 NORTH WEST
+       17: TURN A1 WEST SOUTH
+       18: MOVE A1 C_0_4 C_1_4 SOUTH
+       19: UNLOCK-DOOR A1 C_1_4 C_2_4 SOUTH BLUE
+       20: MOVE A2 C_2_3 C_2_4 EAST
+       21: MOVE A2 C_2_4 C_2_5 EAST
+       22: MOVE A1 C_1_4 C_2_4 SOUTH
+       23: TURN A1 SOUTH WEST
+       24: MOVE A1 C_2_4 C_2_3 WEST
+       25: TURN A1 WEST SOUTH
+       26: MOVE A1 C_2_3 C_3_3 SOUTH
+       27: MOVE A1 C_3_3 C_4_3 SOUTH
+     
+
+time spent:    0.00 seconds instantiating 1760 easy, 0 hard action templates
+               0.00 seconds reachability analysis, yielding 274 facts and 1144 actions
+               0.00 seconds creating final representation with 266 relevant facts, 0 relevant fluents
+               0.00 seconds computing LNF
+               0.00 seconds building connectivity graph
+               0.00 seconds searching, evaluating 63 states, to a max depth of 3
+               0.00 seconds total time
+
